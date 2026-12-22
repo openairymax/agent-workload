@@ -2,7 +2,7 @@
 
 English | [简体中文](README_zh.md)
 
-**Current release:** [v0.1.15](https://atomgit.com/openairymax/agentrt/releases/tag/v0.1.15)
+**Current release:** [v0.1.21](https://atomgit.com/openairymax/agentrt/releases/tag/v0.1.21)
 
 This repository collects the **user-space** side of the Airymax platform: the
 runtime, the developer SDKs, the agent/skill ecosystem, and the shippable

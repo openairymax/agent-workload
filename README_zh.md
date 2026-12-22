@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-**当前版本：** [v0.1.15](https://atomgit.com/openairymax/agentrt/releases/tag/v0.1.15)
+**当前版本：** [v0.1.21](https://atomgit.com/openairymax/agentrt/releases/tag/v0.1.21)
 
 本仓库汇集 Airymax 平台的**用户态**工程：智能体运行时、面向开发者的 SDK、
 智能体与技能生态，以及基于它们交付的产品。如果你希望在自己的机器上运行
